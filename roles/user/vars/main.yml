@@ -22,6 +22,8 @@ user_nvim_plugins:
     src: nvim/lazy.lua
   - dest: plugins/airline.lua
     src: nvim/airline.lua
+  - dest: plugins/alloy.lua
+    src: nvim/alloy.lua
   - dest: plugins/ansible.lua
     src: nvim/ansible.lua
   - dest: plugins/go.lua
