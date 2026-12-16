@@ -152,12 +152,11 @@
         },
         "certifi": {
             "hashes": [
-                "sha256:73191c47aaa79da394e8fee2dbc2ec827432cab56311122c9e47abf79e390f62",
-                "sha256:b9995d97b64d0431a5af837d8ca8cd6238104d1f319f04bd93ea43124d6c861e"
+                "sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+                "sha256:af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"
             ],
-            "index": "pypi",
             "markers": "python_version >= '3.7'",
-            "version": "==2026.10.18"
+            "version": "==2026.11.20"
         },
         "cffi": {
             "hashes": [
@@ -522,10 +521,10 @@
         },
         "distlib": {
             "hashes": [
-                "sha256:ca4175b4ac7f71223cc30ed7248c45d2b38c2439d8ee6e498ab67ed63cf3508d",
-                "sha256:cf09d55b1e85a89576b036aeb71550bfd68320f3f21761ca329eadadad918638"
+                "sha256:0e40821787eb8831fad1a5a240bc1492f4b206dac47b2f6307576109a6539020",
+                "sha256:5ecb9de421959c555a9c322614685c4584c5875030047663ae54042ffca80a61"
             ],
-            "version": "==0.4.4"
+            "version": "==0.4.5"
         },
         "docutils": {
             "hashes": [
@@ -537,11 +536,11 @@
         },
         "filelock": {
             "hashes": [
-                "sha256:02a8801bc6b2a80921bf3d7895c63084d53bae2a3c86783adce5ae2b89a1825b",
-                "sha256:4f0a21c70447782453c06bb20a9863ee385ead1abaef22049af79289496851b3"
+                "sha256:2551a23c23cc31420d022ffcbba97c6fc6999a1abb40a2ddeda38a72b91028c5",
+                "sha256:3ace890db0e3a1ac9491681fc86467f5f48cef4c90ffb82a2692aedd52f6fb15"
             ],
             "markers": "python_version >= '3.11'",
-            "version": "==4.3.2"
+            "version": "==4.6.0"
         },
         "gitdb": {
             "hashes": [
@@ -843,20 +842,20 @@
         },
         "pipenv": {
             "hashes": [
-                "sha256:70f53e11c9429f2ce2511aa044bfd20b1e9c3e8aa3492978894d679fc96e18c3",
-                "sha256:87ae9e8315c8e1898d393b9eb21b4a799b2354c26e9aa81c4a1258cd2fd45f92"
+                "sha256:055a826e9d9e304028b9045300c9bb17dc95d344605eed2c0193b3ac15d26f0d",
+                "sha256:5302538e9801d32de91524db6852349042637f6a2d7342cebf38b4aafbcecf0a"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.11'",
-            "version": "==2026.11.0"
+            "version": "==2026.12.6"
         },
         "platformdirs": {
             "hashes": [
-                "sha256:c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d",
-                "sha256:d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea"
+                "sha256:163c3011ee2daaa9d328c98cbab692058fc4e2e1a87493ce6297cb799624cfd7",
+                "sha256:9eec30ef2018b9ce6c5644a64c9d87b3dbc2329dd759747bc61e5683238971c4"
             ],
             "markers": "python_version >= '3.11'",
-            "version": "==4.14.9"
+            "version": "==4.15.0"
         },
         "pluggy": {
             "hashes": [
@@ -940,11 +939,11 @@
         },
         "python-discovery": {
             "hashes": [
-                "sha256:6dfa5a9d3bb478eaf4f4e6afe55dc8367ec4bcca61715c7f5542d3c5b2df51e8",
-                "sha256:a69460fe821973cbe7586c6ddb6ccf2261debf2c05691b82c5c31a847615c309"
+                "sha256:b98141b02a8a1b4b8a29b382fd917b67e751df34fffcb63f05da98e1b46004f4",
+                "sha256:cf2485fd2ae29c36984d89cac2a6ce64d7fb566ee5035eb6db39a25c55f8564a"
             ],
             "markers": "python_version >= '3.9'",
-            "version": "==1.9.9"
+            "version": "==1.9.13"
         },
         "pyyaml": {
             "hashes": [
@@ -1051,12 +1050,11 @@
         },
         "setuptools": {
             "hashes": [
-                "sha256:23657205b63d4d31395ab917815247f694aafad28cd21316bf5fd45a51048ea0",
-                "sha256:5231689c6ac8156cd155cfb98c3fd6fb252c3e7e9bd3d78b64d3c55f132624c9"
+                "sha256:3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc",
+                "sha256:ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
             ],
-            "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==84.1.0"
+            "version": "==84.2.1"
         },
         "six": {
             "hashes": [
@@ -1252,12 +1250,11 @@
         },
         "virtualenv": {
             "hashes": [
-                "sha256:5fbb04138a4861580b78ba9110d529a26bc48fcc93c8ec36bc0202eeed96a788",
-                "sha256:de5307ba4b9a0001d9c8ea02832d38f63ca432880f416c1bface61c4323fd905"
+                "sha256:7ec29cfa141b0da1bf394a36a43b6ddecd9e479a60ea133881d4ffd8306968a4",
+                "sha256:dad2b34e1d991b7dbff765a082fba8aa3e680ef061c2d34ef30520f71ccd333e"
             ],
-            "index": "pypi",
-            "markers": "python_version >= '3.9'",
-            "version": "==21.14.13"
+            "markers": "python_version >= '3.10'",
+            "version": "==21.18.0"
         },
         "watchfiles": {
             "hashes": [
