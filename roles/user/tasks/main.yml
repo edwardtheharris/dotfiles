@@ -87,3 +87,5 @@
   loop_control:
     loop_var: user_item
   become: true
+  tags:
+    - nvim_plugins
