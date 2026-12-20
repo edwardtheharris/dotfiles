@@ -1,10 +1,11 @@
 ---
 - name: Init arch user
-  hosts: media00,all
+  hosts: claudia
   roles:
     - role: user
       tags:
         - user
+        - nvim_plugins
       vars:
         user_copy_rc_files:
           - dest: .bash_profile
@@ -41,12 +42,13 @@
       tags:
         - ping
 - name: Init root user
-  hosts: media00
+  hosts: claudia
   become: true
   roles:
     - role: user
       tags:
         - root
+        - nvim_plugins
       vars:
         user_copy_rc_files:
           - dest: .bash_profile
