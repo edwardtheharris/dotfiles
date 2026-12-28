@@ -2195,14 +2195,14 @@ standard = ["colorama (>=0.4) ; sys_platform == \"win32\"", "httptools (>=0.6.3)
 
 [[package]]
 name = "version-query"
-version = "1.8.0"
+version = "1.8.1"
 description = "Zero-overhead package versioning for Python."
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "version_query-1.8.0-py3-none-any.whl", hash = "sha256:717a3ebc8b1f2fa8e2c967167a5082494d1c6af214c085e7324774dd099cb8b2"},
-    {file = "version_query-1.8.0.tar.gz", hash = "sha256:961cf1e90f1155f403b0dd0ec18762018231ff7ea00fe38030cd3003220e6e56"},
+    {file = "version_query-1.8.1-py3-none-any.whl", hash = "sha256:822cf828e5da16ecce4fde32b85d886bda05a32692ef06d8b2faa2a1f6476990"},
+    {file = "version_query-1.8.1.tar.gz", hash = "sha256:39fada322e7ba4c0d3867049375d6844a91d2c83ad96b4b969f31c9e44e61703"},
 ]
 
 [package.dependencies]
@@ -2452,4 +2452,4 @@ dev = ["black (>=19.3b0) ; python_version >= \"3.6\"", "pytest (>=4.6.2)"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12"
-content-hash = "2a6d19cbe4cc2d6b4b7b1a92709912f8ad815da045fab1783edd22e693370ca7"
+content-hash = "c0ac38cb6522588108786cd4bc0cbe059fce8a13b59c3234da6675c9e1830306"
